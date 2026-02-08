@@ -1,0 +1,338 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  width: 100%;
+  background: rgb(43, 43, 43);
+  color: white;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  width: 152px;
+  height: 60px;
+  padding-right: 30px;
+  padding-left: 30px;
+  border: none;
+  align-items: center;
+  text-align: center;
+  color: white;
+  font-size: 20px;
+  background: rgb(162, 89, 255);
+  border-radius: 20px;
+  padding: 10px 19px;
+}
+
+form button {
+  width: 330px;
+  height: 46px;
+  gap: 12px;
+  background: rgb(162, 89, 255);
+  padding-right: 50px;
+  padding-left: 50px;
+  border-radius: 20px;
+  padding: 10px 12px;
+}
+
+p {
+  font-family: Work Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(214, 199, 199);
+  line-height: 160%;
+  letter-spacing: 0%;
+}
+
+span {
+  font-family: Work Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(133, 133, 132);
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+
+h4 {
+  font-family: Work Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 22px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 4rem;
+  align-items: center;
+}
+nav .links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+nav .links a {
+  color: white;
+  font-family: Work Sans;
+  font-weight: 600px;
+  font-style: SemiBold;
+  font-size: 16px;
+  text-align: center;
+}
+
+section {
+  padding: 40px 115px;
+  display: flex;
+  justify-content: space-between;
+}
+section .tex h1 {
+  font-family: Work Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 51px;
+  color: rgb(255, 255, 255);
+  line-height: 110%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+section .tex .globs .gl1 {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+section .tex .btn {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+section .tex .btn .Ani {
+  border-radius: 20px;
+  background-color: rgb(59, 59, 59);
+  padding: 12px 30px;
+}
+section .mini {
+  height: 200px;
+  border-radius: 20px;
+  padding: 30px 30px;
+  background: rgb(59, 59, 59);
+}
+section .mini h6 {
+  font-family: Space Mono;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  color: rgb(255, 255, 255);
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+section .mini .namer {
+  display: flex;
+  align-items: center;
+}
+section .mini .namer .eli h1 {
+  font-family: Space Mono;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 38px;
+  color: rgb(255, 255, 255);
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+section .mini .namer .eli h5 {
+  font-family: Space Mono;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  color: rgb(255, 255, 255);
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+section .mini .bi {
+  border-radius: 20px;
+  padding: 19px 40px;
+  background: rgb(162, 89, 255);
+  text-align: center;
+}
+section .mini h2 {
+  font-family: Work Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.boxes {
+  padding: 80px 115px;
+}
+.boxes .tex {
+  display: flex;
+  align-items: center;
+  gap: 800px;
+}
+.boxes .tex h1 {
+  font-family: Work Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 38px;
+  color: rgb(255, 255, 255);
+  line-height: 120%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+.boxes .tex .btnn .go {
+  border-radius: 20px;
+  border: 2px solid rgb(162, 89, 255);
+  padding: 19px 20px;
+  background: none;
+  display: flex;
+  align-items: center;
+}
+.boxes .tex .btnn h6 {
+  font-family: Work Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.boxess {
+  padding: 60px 115px;
+}
+.boxess .box {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  justify-content: center;
+}
+.boxess .box .box1 {
+  border-radius: 20px;
+  background: rgb(59, 59, 59);
+}
+.boxess .box .box1 .mtn {
+  padding: 20px 30px;
+}
+.boxess .box .box1 .mtn h2 {
+  font-family: Work Sans;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 22px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+.boxess .box .box1 .mtn .h3 {
+  display: flex;
+  gap: 3px;
+}
+.boxess .box .box1 .mtn .h3 h3 {
+  font-family: Space Mono;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+.boxess .box .box1 .mtn .ikki {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+}
+.boxess .box .box1 .mtn .ikki .pr p {
+  font-family: Space Mono;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12px;
+  color: rgb(133, 133, 132);
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+.boxess .box .box1 .mtn .ikki .pr h4 {
+  font-family: Space Mono;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(255, 255, 255);
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+
+footer {
+  background: rgb(59, 59, 59);
+}
+footer .uchlik {
+  display: flex;
+  padding: 46px 140px;
+  gap: 80px;
+  justify-content: center;
+}
+footer .uchlik h1 {
+  font-family: Space Mono;
+  font-weight: 700px;
+  font-style: Bold;
+  font-size: 22px;
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+footer .uchlik h3 {
+  font-family: Work Sans;
+  font-weight: 400px;
+  font-style: Regular;
+  font-size: 16px;
+  color: rgb(204, 204, 204);
+  line-height: 140%;
+  letter-spacing: 0%;
+}
+footer .uchlik input {
+  width: 320px;
+  height: 60px;
+  gap: 12px;
+  padding-left: 20px;
+  border-radius: 20px;
+}
+footer .uchlik .emel {
+  align-items: center;
+}
+footer .linya {
+  width: 1049.4138183594px;
+  height: 0px;
+  background: rgb(133, 133, 132);
+  border: 1px solid rgb(133, 133, 132);
+  border-width: 1px;
+}
+footer h4 {
+  font-family: Work Sans;
+  font-weight: 400px;
+  font-style: Regular;
+  font-size: 12px;
+  color: rgb(204, 204, 204);
+  line-height: 110%;
+  letter-spacing: 0%;
+}
+footer .sollo {
+  padding-left: 115px;
+  align-items: center;
+}
+
+/*# sourceMappingURL=index.css.map */

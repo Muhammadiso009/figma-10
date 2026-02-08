@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"name": "sass2",
+			"path": ".."
+		},
+		{
+			"name": "sass",
+			"path": "../../sass"
+		}
+	],
+	"settings": {}
+}

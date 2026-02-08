@@ -1,0 +1,22 @@
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding:20px 4rem ;
+    align-items: center;
+    .links{
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        a{
+            color: white;
+            font-family: Work Sans;
+font-weight: 600px;
+font-style: SemiBold;
+font-size: 16px;
+
+text-align: center;
+
+        }
+    }
+  
+}

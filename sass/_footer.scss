@@ -1,0 +1,67 @@
+footer{
+    background: rgba(59, 59, 59, 1);
+    .uchlik{
+        display: flex;
+        padding: 46px 140px;
+        gap: 80px;
+        justify-content: center;
+        h1{
+            font-family: Space Mono;
+font-weight: 700px;
+font-style: Bold;
+font-size: 22px;
+
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+        }
+        h3{
+            font-family: Work Sans;
+font-weight: 400px;
+font-style: Regular;
+font-size: 16px;
+color:rgba(204, 204, 204, 1) ;
+line-height: 140%;
+letter-spacing: 0%;
+
+        }
+        input{
+            width: 320px;
+height: 60px;
+gap: 12px;
+
+
+padding-left: 20px;
+border-radius: 20px;
+
+        }
+        .emel{
+            align-items: center;
+          
+        }
+    }
+    .linya{
+        width: 1049.4138183593789px;
+height: 0px;
+background:rgba(133, 133, 132, 1) ;
+border: 1px solid rgba(133, 133, 132, 1);
+border-width: 1px;
+
+    }
+    h4{
+        font-family: Work Sans;
+font-weight: 400px;
+font-style: Regular;
+font-size: 12px;
+color:rgba(204, 204, 204, 1) ;
+line-height: 110.00000000000001%;
+letter-spacing: 0%;
+
+    }
+    .sollo{
+        padding-left: 115px;
+        align-items: center;
+        
+    }
+}

@@ -1,0 +1,35 @@
+section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-right: 250px;
+}
+section form h1 {
+  font-family: Work Sans;
+  font-weight: 600px;
+  font-style: SemiBold;
+  font-size: 51px;
+  line-height: 110%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  text-transform: capitalize;
+}
+section form p {
+  font-family: Work Sans;
+  font-weight: 400px;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(255, 255, 255);
+  line-height: 160%;
+  letter-spacing: 0%;
+  text-transform: capitalize;
+}
+section form input {
+  width: 310px;
+  height: 46px;
+  gap: 12px;
+  padding-left: 20px;
+  border-radius: 20px;
+}
+
+/*# sourceMappingURL=section.css.map */

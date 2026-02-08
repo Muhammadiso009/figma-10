@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    width: 100%;
+    background: rgba(43, 43, 43, 1);
+    color: white;
+}
+a {
+    text-decoration: none;
+}
+button{
+    width: 152px;
+height: 60px;
+padding-right: 30px;
+padding-left: 30px;
+border: none;
+align-items:center ;
+text-align: center;
+color: white;
+font-size: 20px;
+background: rgba(162, 89, 255, 1);
+
+border-radius: 20px;
+padding: 10px 19px;
+}
+form{
+    button{
+        width: 330px;
+height: 46px;
+gap: 12px;
+background: rgba(162, 89, 255, 1);
+padding-right: 50px;
+padding-left: 50px;
+border-radius: 20px;
+padding:10px 12px ;
+
+    }
+}
+p{
+    font-family: Work Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:  rgb(214, 199, 199);
+line-height: 160%;
+letter-spacing: 0%;
+
+}
+span{
+    font-family: Work Sans;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color: rgba(133, 133, 132, 1);
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+}
+h4{
+   font-family: Work Sans;
+font-weight: 600;
+font-style: SemiBold;
+font-size: 22px;
+color: rgba(255, 255, 255, 1);
+line-height: 140%;
+letter-spacing: 0%;
+text-transform: capitalize;
+ 
+}
+@import "nav";
+@import "section";
+@import "footer";

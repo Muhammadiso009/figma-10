@@ -1,0 +1,65 @@
+header{
+    .header{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    margin: 80px 125px;
+    h1{
+       
+font-weight: 600px;
+font-size: 67px;
+line-height: 110.00000000000001%;
+letter-spacing: 0%;
+vertical-align: middle;
+text-transform: capitalize;
+color: white;
+    }
+    p{
+font-weight: 400px;
+font-size: 22px;
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: capitalize;
+color: white;
+    }
+    button{
+        width: 224px;
+height: 60px;
+padding-right: 50px;
+padding-left: 50px;
+gap: 12px;
+background-color: #A259FF;
+opacity: 1;
+border-radius: 20px;
+color: white;
+    }
+    .img{
+        display: flex;
+        text-align: center;
+        align-items: center;
+        gap: 10px;
+       
+    }
+   .box{
+    width: 510px;
+height: 510px;
+
+opacity: 1;
+
+    background-color: #3B3B3B;
+    border-radius: 20px;
+   }
+   h5{
+font-weight: 600px;
+font-size: 22px;
+line-height: 140%;
+letter-spacing: 0%;
+text-transform: capitalize;
+
+   }
+   .img1{
+ margin: 20px 18px;
+ color: white;
+   }
+}
+   }
